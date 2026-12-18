@@ -55,8 +55,10 @@ export const getStateCropStats = (state, metric = 'All') =>
     params: metric && metric !== 'All' ? { metric } : {},
   });
 
-// AI Chat endpoint
+// AI Chat endpoints
 export const askAI = (data) => api.post('/chat', data);
+export const getChatHistory = () => api.get('/chat/history');
+export const clearChatHistory = () => api.delete('/chat/history');
 
 // Crop Vision Scanner endpoint
 export const scanCrop = (formData) =>

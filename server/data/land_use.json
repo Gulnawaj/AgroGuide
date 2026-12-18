@@ -1,0 +1,182 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "fertileArea": 7800000,
+    "nonFertileArea": 8496000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "fertileArea": 450000,
+    "nonFertileArea": 7924000
+  },
+  {
+    "state": "Assam",
+    "fertileArea": 3200000,
+    "nonFertileArea": 4643000
+  },
+  {
+    "state": "Bihar",
+    "fertileArea": 6500000,
+    "nonFertileArea": 2916000
+  },
+  {
+    "state": "Chhattisgarh",
+    "fertileArea": 5300000,
+    "nonFertileArea": 8219000
+  },
+  {
+    "state": "Goa",
+    "fertileArea": 140000,
+    "nonFertileArea": 230000
+  },
+  {
+    "state": "Gujarat",
+    "fertileArea": 10800000,
+    "nonFertileArea": 8802000
+  },
+  {
+    "state": "Haryana",
+    "fertileArea": 3600000,
+    "nonFertileArea": 821000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "fertileArea": 750000,
+    "nonFertileArea": 4817000
+  },
+  {
+    "state": "Jharkhand",
+    "fertileArea": 2800000,
+    "nonFertileArea": 5171000
+  },
+  {
+    "state": "Karnataka",
+    "fertileArea": 11200000,
+    "nonFertileArea": 7979000
+  },
+  {
+    "state": "Kerala",
+    "fertileArea": 2300000,
+    "nonFertileArea": 1586000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "fertileArea": 15800000,
+    "nonFertileArea": 15024000
+  },
+  {
+    "state": "Maharashtra",
+    "fertileArea": 17400000,
+    "nonFertileArea": 13371000
+  },
+  {
+    "state": "Manipur",
+    "fertileArea": 280000,
+    "nonFertileArea": 1952000
+  },
+  {
+    "state": "Meghalaya",
+    "fertileArea": 340000,
+    "nonFertileArea": 1902000
+  },
+  {
+    "state": "Mizoram",
+    "fertileArea": 160000,
+    "nonFertileArea": 1948000
+  },
+  {
+    "state": "Nagaland",
+    "fertileArea": 390000,
+    "nonFertileArea": 1267000
+  },
+  {
+    "state": "Odisha",
+    "fertileArea": 5400000,
+    "nonFertileArea": 10170000
+  },
+  {
+    "state": "Punjab",
+    "fertileArea": 4200000,
+    "nonFertileArea": 836000
+  },
+  {
+    "state": "Rajasthan",
+    "fertileArea": 18200000,
+    "nonFertileArea": 16023000
+  },
+  {
+    "state": "Sikkim",
+    "fertileArea": 90000,
+    "nonFertileArea": 620000
+  },
+  {
+    "state": "Tamil Nadu",
+    "fertileArea": 6100000,
+    "nonFertileArea": 6905000
+  },
+  {
+    "state": "Telangana",
+    "fertileArea": 6300000,
+    "nonFertileArea": 4910000
+  },
+  {
+    "state": "Tripura",
+    "fertileArea": 320000,
+    "nonFertileArea": 729000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "fertileArea": 17600000,
+    "nonFertileArea": 6492000
+  },
+  {
+    "state": "Uttarakhand",
+    "fertileArea": 820000,
+    "nonFertileArea": 4528000
+  },
+  {
+    "state": "West Bengal",
+    "fertileArea": 5800000,
+    "nonFertileArea": 3075000
+  },
+  {
+    "state": "Delhi",
+    "fertileArea": 28000,
+    "nonFertileArea": 120300
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "fertileArea": 890000,
+    "nonFertileArea": 3334000
+  },
+  {
+    "state": "Ladakh",
+    "fertileArea": 35000,
+    "nonFertileArea": 5865000
+  },
+  {
+    "state": "Chandigarh",
+    "fertileArea": 1200,
+    "nonFertileArea": 10200
+  },
+  {
+    "state": "Puducherry",
+    "fertileArea": 22000,
+    "nonFertileArea": 27000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "fertileArea": 45000,
+    "nonFertileArea": 780000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "fertileArea": 24000,
+    "nonFertileArea": 36300
+  },
+  {
+    "state": "Lakshadweep",
+    "fertileArea": 2600,
+    "nonFertileArea": 600
+  }
+]

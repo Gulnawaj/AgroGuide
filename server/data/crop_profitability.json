@@ -1,0 +1,3032 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 33000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 38000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Chillies",
+    "year": 2021,
+    "profitPerHectare": 85000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Chillies",
+    "year": 2022,
+    "profitPerHectare": 92000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Chillies",
+    "year": 2023,
+    "profitPerHectare": 105000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Chillies",
+    "year": 2024,
+    "profitPerHectare": 112000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Chillies",
+    "year": 2025,
+    "profitPerHectare": 120000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Groundnut",
+    "year": 2021,
+    "profitPerHectare": 24000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Groundnut",
+    "year": 2022,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Groundnut",
+    "year": 2023,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Groundnut",
+    "year": 2024,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Groundnut",
+    "year": 2025,
+    "profitPerHectare": 33500
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Kiwi",
+    "year": 2021,
+    "profitPerHectare": 95000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Kiwi",
+    "year": 2022,
+    "profitPerHectare": 105000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Kiwi",
+    "year": 2023,
+    "profitPerHectare": 118000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Kiwi",
+    "year": 2024,
+    "profitPerHectare": 128000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Kiwi",
+    "year": 2025,
+    "profitPerHectare": 138000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Large Cardamom",
+    "year": 2021,
+    "profitPerHectare": 110000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Large Cardamom",
+    "year": 2022,
+    "profitPerHectare": 122000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Large Cardamom",
+    "year": 2023,
+    "profitPerHectare": 135000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Large Cardamom",
+    "year": 2024,
+    "profitPerHectare": 148000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Large Cardamom",
+    "year": 2025,
+    "profitPerHectare": 160000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 19000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 21000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 25000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Assam",
+    "crop": "Tea",
+    "year": 2021,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Assam",
+    "crop": "Tea",
+    "year": 2022,
+    "profitPerHectare": 78000
+  },
+  {
+    "state": "Assam",
+    "crop": "Tea",
+    "year": 2023,
+    "profitPerHectare": 84000
+  },
+  {
+    "state": "Assam",
+    "crop": "Tea",
+    "year": 2024,
+    "profitPerHectare": 90000
+  },
+  {
+    "state": "Assam",
+    "crop": "Tea",
+    "year": 2025,
+    "profitPerHectare": 96000
+  },
+  {
+    "state": "Assam",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Assam",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 24000
+  },
+  {
+    "state": "Assam",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Assam",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Assam",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Assam",
+    "crop": "Jute",
+    "year": 2021,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Assam",
+    "crop": "Jute",
+    "year": 2022,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Assam",
+    "crop": "Jute",
+    "year": 2023,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Assam",
+    "crop": "Jute",
+    "year": 2024,
+    "profitPerHectare": 33500
+  },
+  {
+    "state": "Assam",
+    "crop": "Jute",
+    "year": 2025,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "Bihar",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 45000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Potato",
+    "year": 2021,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Potato",
+    "year": 2022,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Potato",
+    "year": 2023,
+    "profitPerHectare": 50000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Potato",
+    "year": 2024,
+    "profitPerHectare": 55000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Potato",
+    "year": 2025,
+    "profitPerHectare": 60000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 25000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 27500
+  },
+  {
+    "state": "Bihar",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 30000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 33000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 25000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 37000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 25500
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 33000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Pulses",
+    "year": 2021,
+    "profitPerHectare": 21000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Pulses",
+    "year": 2022,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Pulses",
+    "year": 2023,
+    "profitPerHectare": 25500
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Pulses",
+    "year": 2024,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Pulses",
+    "year": 2025,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Goa",
+    "crop": "Cashew Nut",
+    "year": 2021,
+    "profitPerHectare": 48000
+  },
+  {
+    "state": "Goa",
+    "crop": "Cashew Nut",
+    "year": 2022,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Goa",
+    "crop": "Cashew Nut",
+    "year": 2023,
+    "profitPerHectare": 57000
+  },
+  {
+    "state": "Goa",
+    "crop": "Cashew Nut",
+    "year": 2024,
+    "profitPerHectare": 62000
+  },
+  {
+    "state": "Goa",
+    "crop": "Cashew Nut",
+    "year": 2025,
+    "profitPerHectare": 67000
+  },
+  {
+    "state": "Goa",
+    "crop": "Coconut",
+    "year": 2021,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Goa",
+    "crop": "Coconut",
+    "year": 2022,
+    "profitPerHectare": 56000
+  },
+  {
+    "state": "Goa",
+    "crop": "Coconut",
+    "year": 2023,
+    "profitPerHectare": 61000
+  },
+  {
+    "state": "Goa",
+    "crop": "Coconut",
+    "year": 2024,
+    "profitPerHectare": 66000
+  },
+  {
+    "state": "Goa",
+    "crop": "Coconut",
+    "year": 2025,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Goa",
+    "crop": "Paddy",
+    "year": 2021,
+    "profitPerHectare": 20000
+  },
+  {
+    "state": "Goa",
+    "crop": "Paddy",
+    "year": 2022,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Goa",
+    "crop": "Paddy",
+    "year": 2023,
+    "profitPerHectare": 24000
+  },
+  {
+    "state": "Goa",
+    "crop": "Paddy",
+    "year": 2024,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Goa",
+    "crop": "Paddy",
+    "year": 2025,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Cotton",
+    "year": 2021,
+    "profitPerHectare": 38000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Cotton",
+    "year": 2022,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Cotton",
+    "year": 2023,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Cotton",
+    "year": 2024,
+    "profitPerHectare": 49500
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Cotton",
+    "year": 2025,
+    "profitPerHectare": 53000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Groundnut",
+    "year": 2021,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Groundnut",
+    "year": 2022,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Groundnut",
+    "year": 2023,
+    "profitPerHectare": 41000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Groundnut",
+    "year": 2024,
+    "profitPerHectare": 44500
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Groundnut",
+    "year": 2025,
+    "profitPerHectare": 48000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Castor Seed",
+    "year": 2021,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Castor Seed",
+    "year": 2022,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Castor Seed",
+    "year": 2023,
+    "profitPerHectare": 37000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Castor Seed",
+    "year": 2024,
+    "profitPerHectare": 40500
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Castor Seed",
+    "year": 2025,
+    "profitPerHectare": 44000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 38000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 41500
+  },
+  {
+    "state": "Haryana",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 45000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 48500
+  },
+  {
+    "state": "Haryana",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 39500
+  },
+  {
+    "state": "Haryana",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 43000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 46500
+  },
+  {
+    "state": "Haryana",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 50000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Mustard",
+    "year": 2021,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Mustard",
+    "year": 2022,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "Haryana",
+    "crop": "Mustard",
+    "year": 2023,
+    "profitPerHectare": 42500
+  },
+  {
+    "state": "Haryana",
+    "crop": "Mustard",
+    "year": 2024,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Mustard",
+    "year": 2025,
+    "profitPerHectare": 49500
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Apple",
+    "year": 2021,
+    "profitPerHectare": 135000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Apple",
+    "year": 2022,
+    "profitPerHectare": 148000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Apple",
+    "year": 2023,
+    "profitPerHectare": 162000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Apple",
+    "year": 2024,
+    "profitPerHectare": 175000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Apple",
+    "year": 2025,
+    "profitPerHectare": 190000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Off-season Vegetables",
+    "year": 2021,
+    "profitPerHectare": 65000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Off-season Vegetables",
+    "year": 2022,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Off-season Vegetables",
+    "year": 2023,
+    "profitPerHectare": 80000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Off-season Vegetables",
+    "year": 2024,
+    "profitPerHectare": 88000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Off-season Vegetables",
+    "year": 2025,
+    "profitPerHectare": 96000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 21000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 25500
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 21000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 25500
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 24500
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Pulses",
+    "year": 2021,
+    "profitPerHectare": 20000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Pulses",
+    "year": 2022,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Pulses",
+    "year": 2023,
+    "profitPerHectare": 24500
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Pulses",
+    "year": 2024,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Pulses",
+    "year": 2025,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Sugarcane",
+    "year": 2021,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Sugarcane",
+    "year": 2022,
+    "profitPerHectare": 56500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Sugarcane",
+    "year": 2023,
+    "profitPerHectare": 61500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Sugarcane",
+    "year": 2024,
+    "profitPerHectare": 67000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Sugarcane",
+    "year": 2025,
+    "profitPerHectare": 72500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 29000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 39000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 42500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Cotton",
+    "year": 2021,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Cotton",
+    "year": 2022,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Cotton",
+    "year": 2023,
+    "profitPerHectare": 41000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Cotton",
+    "year": 2024,
+    "profitPerHectare": 44500
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Cotton",
+    "year": 2025,
+    "profitPerHectare": 48000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Natural Rubber",
+    "year": 2021,
+    "profitPerHectare": 58000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Natural Rubber",
+    "year": 2022,
+    "profitPerHectare": 63000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Natural Rubber",
+    "year": 2023,
+    "profitPerHectare": 68500
+  },
+  {
+    "state": "Kerala",
+    "crop": "Natural Rubber",
+    "year": 2024,
+    "profitPerHectare": 74000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Natural Rubber",
+    "year": 2025,
+    "profitPerHectare": 80000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Coconut",
+    "year": 2021,
+    "profitPerHectare": 54000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Coconut",
+    "year": 2022,
+    "profitPerHectare": 58500
+  },
+  {
+    "state": "Kerala",
+    "crop": "Coconut",
+    "year": 2023,
+    "profitPerHectare": 63500
+  },
+  {
+    "state": "Kerala",
+    "crop": "Coconut",
+    "year": 2024,
+    "profitPerHectare": 69000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Coconut",
+    "year": 2025,
+    "profitPerHectare": 74500
+  },
+  {
+    "state": "Kerala",
+    "crop": "Banana",
+    "year": 2021,
+    "profitPerHectare": 62000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Banana",
+    "year": 2022,
+    "profitPerHectare": 68000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Banana",
+    "year": 2023,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Banana",
+    "year": 2024,
+    "profitPerHectare": 82000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Banana",
+    "year": 2025,
+    "profitPerHectare": 90000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Soybean",
+    "year": 2021,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Soybean",
+    "year": 2022,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Soybean",
+    "year": 2023,
+    "profitPerHectare": 32500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Soybean",
+    "year": 2024,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Soybean",
+    "year": 2025,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 45500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Gram",
+    "year": 2021,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Gram",
+    "year": 2022,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Gram",
+    "year": 2023,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Gram",
+    "year": 2024,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Gram",
+    "year": 2025,
+    "profitPerHectare": 41000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Sugarcane",
+    "year": 2021,
+    "profitPerHectare": 54000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Sugarcane",
+    "year": 2022,
+    "profitPerHectare": 59000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Sugarcane",
+    "year": 2023,
+    "profitPerHectare": 64500
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Sugarcane",
+    "year": 2024,
+    "profitPerHectare": 70000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Sugarcane",
+    "year": 2025,
+    "profitPerHectare": 76000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Cotton",
+    "year": 2021,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Cotton",
+    "year": 2022,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Cotton",
+    "year": 2023,
+    "profitPerHectare": 39000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Cotton",
+    "year": 2024,
+    "profitPerHectare": 42500
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Cotton",
+    "year": 2025,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Soybean",
+    "year": 2021,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Soybean",
+    "year": 2022,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Soybean",
+    "year": 2023,
+    "profitPerHectare": 31500
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Soybean",
+    "year": 2024,
+    "profitPerHectare": 34500
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Soybean",
+    "year": 2025,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "Manipur",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 24000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 26500
+  },
+  {
+    "state": "Manipur",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 29000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 31500
+  },
+  {
+    "state": "Manipur",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Pineapple",
+    "year": 2021,
+    "profitPerHectare": 55000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Pineapple",
+    "year": 2022,
+    "profitPerHectare": 60000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Pineapple",
+    "year": 2023,
+    "profitPerHectare": 66000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Pineapple",
+    "year": 2024,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Pineapple",
+    "year": 2025,
+    "profitPerHectare": 78000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Ginger",
+    "year": 2021,
+    "profitPerHectare": 60000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Ginger",
+    "year": 2022,
+    "profitPerHectare": 66000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Ginger",
+    "year": 2023,
+    "profitPerHectare": 73000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Ginger",
+    "year": 2024,
+    "profitPerHectare": 80000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Ginger",
+    "year": 2025,
+    "profitPerHectare": 88000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Ginger",
+    "year": 2021,
+    "profitPerHectare": 62000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Ginger",
+    "year": 2022,
+    "profitPerHectare": 68000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Ginger",
+    "year": 2023,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Ginger",
+    "year": 2024,
+    "profitPerHectare": 82000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Ginger",
+    "year": 2025,
+    "profitPerHectare": 90000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Potato",
+    "year": 2021,
+    "profitPerHectare": 44000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Potato",
+    "year": 2022,
+    "profitPerHectare": 48000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Potato",
+    "year": 2023,
+    "profitPerHectare": 53000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Potato",
+    "year": 2024,
+    "profitPerHectare": 58000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Potato",
+    "year": 2025,
+    "profitPerHectare": 64000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Pineapple",
+    "year": 2021,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Pineapple",
+    "year": 2022,
+    "profitPerHectare": 57000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Pineapple",
+    "year": 2023,
+    "profitPerHectare": 63000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Pineapple",
+    "year": 2024,
+    "profitPerHectare": 69000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Pineapple",
+    "year": 2025,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Ginger",
+    "year": 2021,
+    "profitPerHectare": 64000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Ginger",
+    "year": 2022,
+    "profitPerHectare": 70000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Ginger",
+    "year": 2023,
+    "profitPerHectare": 77000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Ginger",
+    "year": 2024,
+    "profitPerHectare": 85000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Ginger",
+    "year": 2025,
+    "profitPerHectare": 93000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Turmeric",
+    "year": 2021,
+    "profitPerHectare": 58000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Turmeric",
+    "year": 2022,
+    "profitPerHectare": 63500
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Turmeric",
+    "year": 2023,
+    "profitPerHectare": 69500
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Turmeric",
+    "year": 2024,
+    "profitPerHectare": 76000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Turmeric",
+    "year": 2025,
+    "profitPerHectare": 83000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 24000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 26500
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 29000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 31500
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Naga Chilli",
+    "year": 2021,
+    "profitPerHectare": 82000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Naga Chilli",
+    "year": 2022,
+    "profitPerHectare": 90000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Naga Chilli",
+    "year": 2023,
+    "profitPerHectare": 99000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Naga Chilli",
+    "year": 2024,
+    "profitPerHectare": 108000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Naga Chilli",
+    "year": 2025,
+    "profitPerHectare": 118000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 25000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 27500
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 30000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 32500
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 21000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 23500
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 24000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 26500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 32500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Groundnut",
+    "year": 2021,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Groundnut",
+    "year": 2022,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Groundnut",
+    "year": 2023,
+    "profitPerHectare": 33500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Groundnut",
+    "year": 2024,
+    "profitPerHectare": 36500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Groundnut",
+    "year": 2025,
+    "profitPerHectare": 40000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Pulses",
+    "year": 2021,
+    "profitPerHectare": 21000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Pulses",
+    "year": 2022,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Pulses",
+    "year": 2023,
+    "profitPerHectare": 25500
+  },
+  {
+    "state": "Odisha",
+    "crop": "Pulses",
+    "year": 2024,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Pulses",
+    "year": 2025,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Punjab",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 50000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 54000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 58500
+  },
+  {
+    "state": "Punjab",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 40000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 44000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 48000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 56500
+  },
+  {
+    "state": "Punjab",
+    "crop": "Cotton",
+    "year": 2021,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Cotton",
+    "year": 2022,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "Punjab",
+    "crop": "Cotton",
+    "year": 2023,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Cotton",
+    "year": 2024,
+    "profitPerHectare": 45500
+  },
+  {
+    "state": "Punjab",
+    "crop": "Cotton",
+    "year": 2025,
+    "profitPerHectare": 49000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Mustard",
+    "year": 2021,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Mustard",
+    "year": 2022,
+    "profitPerHectare": 39500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Mustard",
+    "year": 2023,
+    "profitPerHectare": 43500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Mustard",
+    "year": 2024,
+    "profitPerHectare": 47500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Mustard",
+    "year": 2025,
+    "profitPerHectare": 51500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 41000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 44500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Bajra",
+    "year": 2021,
+    "profitPerHectare": 18000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Bajra",
+    "year": 2022,
+    "profitPerHectare": 20000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Bajra",
+    "year": 2023,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Bajra",
+    "year": 2024,
+    "profitPerHectare": 24500
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Bajra",
+    "year": 2025,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Large Cardamom",
+    "year": 2021,
+    "profitPerHectare": 115000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Large Cardamom",
+    "year": 2022,
+    "profitPerHectare": 128000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Large Cardamom",
+    "year": 2023,
+    "profitPerHectare": 142000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Large Cardamom",
+    "year": 2024,
+    "profitPerHectare": 156000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Large Cardamom",
+    "year": 2025,
+    "profitPerHectare": 170000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Ginger",
+    "year": 2021,
+    "profitPerHectare": 65000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Ginger",
+    "year": 2022,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Ginger",
+    "year": 2023,
+    "profitPerHectare": 80000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Ginger",
+    "year": 2024,
+    "profitPerHectare": 88000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Ginger",
+    "year": 2025,
+    "profitPerHectare": 97000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Buckwheat",
+    "year": 2021,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Buckwheat",
+    "year": 2022,
+    "profitPerHectare": 29000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Buckwheat",
+    "year": 2023,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Buckwheat",
+    "year": 2024,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Buckwheat",
+    "year": 2025,
+    "profitPerHectare": 39000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Sugarcane",
+    "year": 2021,
+    "profitPerHectare": 56000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Sugarcane",
+    "year": 2022,
+    "profitPerHectare": 61000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Sugarcane",
+    "year": 2023,
+    "profitPerHectare": 66500
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Sugarcane",
+    "year": 2024,
+    "profitPerHectare": 72500
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Sugarcane",
+    "year": 2025,
+    "profitPerHectare": 78500
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 38000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 41500
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 45000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Banana",
+    "year": 2021,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Banana",
+    "year": 2022,
+    "profitPerHectare": 83000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Banana",
+    "year": 2023,
+    "profitPerHectare": 92000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Banana",
+    "year": 2024,
+    "profitPerHectare": 101000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Banana",
+    "year": 2025,
+    "profitPerHectare": 110000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Cotton",
+    "year": 2021,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Cotton",
+    "year": 2022,
+    "profitPerHectare": 39500
+  },
+  {
+    "state": "Telangana",
+    "crop": "Cotton",
+    "year": 2023,
+    "profitPerHectare": 43500
+  },
+  {
+    "state": "Telangana",
+    "crop": "Cotton",
+    "year": 2024,
+    "profitPerHectare": 47000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Cotton",
+    "year": 2025,
+    "profitPerHectare": 51000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 30000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 33000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 39500
+  },
+  {
+    "state": "Telangana",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 43000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Maize",
+    "year": 2021,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Maize",
+    "year": 2022,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Maize",
+    "year": 2023,
+    "profitPerHectare": 34500
+  },
+  {
+    "state": "Telangana",
+    "crop": "Maize",
+    "year": 2024,
+    "profitPerHectare": 38000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Maize",
+    "year": 2025,
+    "profitPerHectare": 41500
+  },
+  {
+    "state": "Tripura",
+    "crop": "Natural Rubber",
+    "year": 2021,
+    "profitPerHectare": 55000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Natural Rubber",
+    "year": 2022,
+    "profitPerHectare": 60000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Natural Rubber",
+    "year": 2023,
+    "profitPerHectare": 66000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Natural Rubber",
+    "year": 2024,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Natural Rubber",
+    "year": 2025,
+    "profitPerHectare": 78000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Pineapple",
+    "year": 2021,
+    "profitPerHectare": 50000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Pineapple",
+    "year": 2022,
+    "profitPerHectare": 55000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Pineapple",
+    "year": 2023,
+    "profitPerHectare": 61000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Pineapple",
+    "year": 2024,
+    "profitPerHectare": 67000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Pineapple",
+    "year": 2025,
+    "profitPerHectare": 73000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 23000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 25500
+  },
+  {
+    "state": "Tripura",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 30500
+  },
+  {
+    "state": "Tripura",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 33500
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Sugarcane",
+    "year": 2021,
+    "profitPerHectare": 55000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Sugarcane",
+    "year": 2022,
+    "profitPerHectare": 60000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Sugarcane",
+    "year": 2023,
+    "profitPerHectare": 65500
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Sugarcane",
+    "year": 2024,
+    "profitPerHectare": 71500
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Sugarcane",
+    "year": 2025,
+    "profitPerHectare": 77500
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 33000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 39500
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 43000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 47000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Potato",
+    "year": 2021,
+    "profitPerHectare": 45000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Potato",
+    "year": 2022,
+    "profitPerHectare": 50000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Potato",
+    "year": 2023,
+    "profitPerHectare": 56000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Potato",
+    "year": 2024,
+    "profitPerHectare": 62000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Potato",
+    "year": 2025,
+    "profitPerHectare": 68000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Sugarcane",
+    "year": 2021,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Sugarcane",
+    "year": 2022,
+    "profitPerHectare": 57000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Sugarcane",
+    "year": 2023,
+    "profitPerHectare": 62000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Sugarcane",
+    "year": 2024,
+    "profitPerHectare": 67500
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Sugarcane",
+    "year": 2025,
+    "profitPerHectare": 73500
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 29000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 26000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 28500
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 31500
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 34500
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 35000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 38500
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Potato",
+    "year": 2021,
+    "profitPerHectare": 48000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Potato",
+    "year": 2022,
+    "profitPerHectare": 54000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Potato",
+    "year": 2023,
+    "profitPerHectare": 60000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Potato",
+    "year": 2024,
+    "profitPerHectare": 66500
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Potato",
+    "year": 2025,
+    "profitPerHectare": 73000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Jute",
+    "year": 2021,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Jute",
+    "year": 2022,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Jute",
+    "year": 2023,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Jute",
+    "year": 2024,
+    "profitPerHectare": 37000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Jute",
+    "year": 2025,
+    "profitPerHectare": 40500
+  },
+  {
+    "state": "Delhi",
+    "crop": "Vegetables",
+    "year": 2021,
+    "profitPerHectare": 68000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Vegetables",
+    "year": 2022,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Vegetables",
+    "year": 2023,
+    "profitPerHectare": 83000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Vegetables",
+    "year": 2024,
+    "profitPerHectare": 92000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Vegetables",
+    "year": 2025,
+    "profitPerHectare": 101000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 33000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 36000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 39500
+  },
+  {
+    "state": "Delhi",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 43000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 47000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Apple",
+    "year": 2021,
+    "profitPerHectare": 145000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Apple",
+    "year": 2022,
+    "profitPerHectare": 158000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Apple",
+    "year": 2023,
+    "profitPerHectare": 172000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Apple",
+    "year": 2024,
+    "profitPerHectare": 188000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Apple",
+    "year": 2025,
+    "profitPerHectare": 205000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Walnut",
+    "year": 2021,
+    "profitPerHectare": 95000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Walnut",
+    "year": 2022,
+    "profitPerHectare": 105000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Walnut",
+    "year": 2023,
+    "profitPerHectare": 116000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Walnut",
+    "year": 2024,
+    "profitPerHectare": 128000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Walnut",
+    "year": 2025,
+    "profitPerHectare": 140000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Rice",
+    "year": 2021,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Rice",
+    "year": 2022,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Rice",
+    "year": 2023,
+    "profitPerHectare": 32500
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Rice",
+    "year": 2024,
+    "profitPerHectare": 35500
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Rice",
+    "year": 2025,
+    "profitPerHectare": 39000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Apricot",
+    "year": 2021,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Apricot",
+    "year": 2022,
+    "profitPerHectare": 82000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Apricot",
+    "year": 2023,
+    "profitPerHectare": 91000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Apricot",
+    "year": 2024,
+    "profitPerHectare": 100000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Apricot",
+    "year": 2025,
+    "profitPerHectare": 110000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Barley",
+    "year": 2021,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Barley",
+    "year": 2022,
+    "profitPerHectare": 24500
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Barley",
+    "year": 2023,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Barley",
+    "year": 2024,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Barley",
+    "year": 2025,
+    "profitPerHectare": 32500
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Vegetables",
+    "year": 2021,
+    "profitPerHectare": 55000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Vegetables",
+    "year": 2022,
+    "profitPerHectare": 61000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Vegetables",
+    "year": 2023,
+    "profitPerHectare": 68000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Vegetables",
+    "year": 2024,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Vegetables",
+    "year": 2025,
+    "profitPerHectare": 82000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Wheat",
+    "year": 2021,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Wheat",
+    "year": 2022,
+    "profitPerHectare": 37000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Wheat",
+    "year": 2023,
+    "profitPerHectare": 40500
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Wheat",
+    "year": 2024,
+    "profitPerHectare": 44000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Wheat",
+    "year": 2025,
+    "profitPerHectare": 47500
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Paddy",
+    "year": 2021,
+    "profitPerHectare": 28000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Paddy",
+    "year": 2022,
+    "profitPerHectare": 31000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Paddy",
+    "year": 2023,
+    "profitPerHectare": 34000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Paddy",
+    "year": 2024,
+    "profitPerHectare": 37500
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Paddy",
+    "year": 2025,
+    "profitPerHectare": 41000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Sugarcane",
+    "year": 2021,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Sugarcane",
+    "year": 2022,
+    "profitPerHectare": 57000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Sugarcane",
+    "year": 2023,
+    "profitPerHectare": 62500
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Sugarcane",
+    "year": 2024,
+    "profitPerHectare": 68500
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Sugarcane",
+    "year": 2025,
+    "profitPerHectare": 74500
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Coconut",
+    "year": 2021,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Coconut",
+    "year": 2022,
+    "profitPerHectare": 50000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Coconut",
+    "year": 2023,
+    "profitPerHectare": 54500
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Coconut",
+    "year": 2024,
+    "profitPerHectare": 59500
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Coconut",
+    "year": 2025,
+    "profitPerHectare": 65000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Arecanut",
+    "year": 2021,
+    "profitPerHectare": 52000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Arecanut",
+    "year": 2022,
+    "profitPerHectare": 57000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Arecanut",
+    "year": 2023,
+    "profitPerHectare": 62500
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Arecanut",
+    "year": 2024,
+    "profitPerHectare": 68500
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Arecanut",
+    "year": 2025,
+    "profitPerHectare": 75000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Paddy",
+    "year": 2021,
+    "profitPerHectare": 22000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Paddy",
+    "year": 2022,
+    "profitPerHectare": 24500
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Paddy",
+    "year": 2023,
+    "profitPerHectare": 27000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Paddy",
+    "year": 2024,
+    "profitPerHectare": 29500
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Paddy",
+    "year": 2025,
+    "profitPerHectare": 32000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Mango",
+    "year": 2021,
+    "profitPerHectare": 65000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Mango",
+    "year": 2022,
+    "profitPerHectare": 72000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Mango",
+    "year": 2023,
+    "profitPerHectare": 80000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Mango",
+    "year": 2024,
+    "profitPerHectare": 88000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Mango",
+    "year": 2025,
+    "profitPerHectare": 96000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Coconut",
+    "year": 2021,
+    "profitPerHectare": 49000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Coconut",
+    "year": 2022,
+    "profitPerHectare": 53500
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Coconut",
+    "year": 2023,
+    "profitPerHectare": 58500
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Coconut",
+    "year": 2024,
+    "profitPerHectare": 64000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Coconut",
+    "year": 2025,
+    "profitPerHectare": 70000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Banana",
+    "year": 2021,
+    "profitPerHectare": 42000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Banana",
+    "year": 2022,
+    "profitPerHectare": 46000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Banana",
+    "year": 2023,
+    "profitPerHectare": 51000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Banana",
+    "year": 2024,
+    "profitPerHectare": 56000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Banana",
+    "year": 2025,
+    "profitPerHectare": 61500
+  }
+]

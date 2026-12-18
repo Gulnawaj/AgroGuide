@@ -1,0 +1,402 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "soil": "Red Sandy Soil",
+    "description": "Well-drained with high iron content and neutral to slightly acidic pH; suitable for groundnut, pulses, and millets."
+  },
+  {
+    "state": "Andhra Pradesh",
+    "soil": "Black Cotton Soil",
+    "description": "Deep vertisol with heavy clay texture and high moisture retention; optimal for cotton, chillies, and tobacco."
+  },
+  {
+    "state": "Andhra Pradesh",
+    "soil": "Coastal Alluvial Soil",
+    "description": "Nutrient-rich deltaic silt found across the Krishna and Godavari river basins; prime for intensive paddy and sugarcane cultivation."
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "soil": "Mountain Forest Soil",
+    "description": "Loamy, acidic soil rich in organic humus on sloping terrain; ideal for terrace rice, maize, and apple orchards."
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "soil": "Red Loamy Soil",
+    "description": "Deep, well-drained valley soil with good moisture capacity; well-suited for kiwi, large cardamom, and citrus cultivation."
+  },
+  {
+    "state": "Assam",
+    "soil": "Riverine Alluvial Soil",
+    "description": "Highly fertile, silt-rich recent alluvium deposited by the Brahmaputra and Barak rivers; prime for wet rice, jute, and mustard."
+  },
+  {
+    "state": "Assam",
+    "soil": "Red Loam and Lateritic Soil",
+    "description": "Acidic, porous soil found in Karbi Anglong and Barail hills; world-renowned for tea plantations and citrus groves."
+  },
+  {
+    "state": "Bihar",
+    "soil": "Gangetic Alluvial Soil",
+    "description": "Extremely fertile deep silt and clay loam covering north and south plains; excellent for wheat, rice, maize, and sugarcane."
+  },
+  {
+    "state": "Bihar",
+    "soil": "Terai Alluvial Soil",
+    "description": "Moisture-dense, highly humic loam near the northern sub-Himalayan belt; ideal for paddy, sugarcane, and jute."
+  },
+  {
+    "state": "Chhattisgarh",
+    "soil": "Red and Yellow Soil (Matasi)",
+    "description": "Sandy to clay loam soil dominating the central plains; ideal for rainfed paddy, pulses, and linseed."
+  },
+  {
+    "state": "Chhattisgarh",
+    "soil": "Deep Black Soil (Kanhar)",
+    "description": "Moisture-retentive heavy clay vertisol in valley depressions; well-suited for double-cropped wheat, gram, and mustard."
+  },
+  {
+    "state": "Goa",
+    "soil": "Laterite Soil",
+    "description": "Porous, iron-rich acidic soil across the coastal plateaus; highly suitable for cashew, coconut, and mango plantations."
+  },
+  {
+    "state": "Goa",
+    "soil": "Coastal Alluvial Soil",
+    "description": "Fertile estuarine clay loam in reclaimed low-lying khazan lands; traditional bed for wetland paddy."
+  },
+  {
+    "state": "Gujarat",
+    "soil": "Medium to Deep Black Soil",
+    "description": "Moisture-retentive vertisol across Saurashtra and South Gujarat; premier soil for cotton, groundnut, and sugarcane."
+  },
+  {
+    "state": "Gujarat",
+    "soil": "Desert and Saline Soil",
+    "description": "Coarse sandy and saline soil in Kutch and north regions; suitable for drought-hardy castor seed, bajra, and cumin."
+  },
+  {
+    "state": "Gujarat",
+    "soil": "Alluvial Loam Soil",
+    "description": "Fertile loamy silt in the central plains of Mahi and Sabarmati; optimal for wheat, tobacco, and dairy forage."
+  },
+  {
+    "state": "Haryana",
+    "soil": "Indo-Gangetic Alluvial Soil",
+    "description": "Productive, deep loam to sandy loam in central and eastern districts; ideal for intensive wheat, paddy, and sugarcane rotations."
+  },
+  {
+    "state": "Haryana",
+    "soil": "Arid Sandy Soil",
+    "description": "Light, permeable sandy loam in southwestern districts bordering Rajasthan; well-suited for bajra, mustard, and gram."
+  },
+  {
+    "state": "Himachal Pradesh",
+    "soil": "Brown Mountain Forest Soil",
+    "description": "Humus-rich, loamy forest soil on temperate mountain slopes; internationally renowned for apple, pear, and plum orchards."
+  },
+  {
+    "state": "Himachal Pradesh",
+    "soil": "Sub-Montane Alluvial Soil",
+    "description": "Fertile valley loam in Kangra, Una, and Paonta valleys; supports wheat, maize, and off-season vegetable farming."
+  },
+  {
+    "state": "Jharkhand",
+    "soil": "Red Loam Soil",
+    "description": "Acidic, iron-dense soil across the Chota Nagpur plateau; suitable for rainfed pulses, oilseeds, and upland paddy."
+  },
+  {
+    "state": "Jharkhand",
+    "soil": "Micaceous Gravelly Soil",
+    "description": "Porous, gravel-mixed soil with low water holding capacity in mica belts; suitable for millets, maize, and agroforestry."
+  },
+  {
+    "state": "Karnataka",
+    "soil": "Red Sandy and Loamy Soil",
+    "description": "Dominant across southern interior Karnataka; well-drained and ideal for finger millet (ragi), groundnut, and pulses."
+  },
+  {
+    "state": "Karnataka",
+    "soil": "Deep Black Soil",
+    "description": "High clay vertisols across the northern Deccan plateau; ideal for cotton, jowar, sunflower, and sugarcane."
+  },
+  {
+    "state": "Karnataka",
+    "soil": "Laterite Soil",
+    "description": "Acidic, heavily leached iron-aluminum soil along the coastal Western Ghats; ideal for coffee, arecanut, cardamom, and cashew."
+  },
+  {
+    "state": "Kerala",
+    "soil": "Laterite Soil",
+    "description": "Heavily leached, acidic, porous red soil dominating the midlands and foothills; prime for natural rubber, black pepper, and cardamom."
+  },
+  {
+    "state": "Kerala",
+    "soil": "Coastal Alluvial and Kari Soil",
+    "description": "Humus-rich alluvial and acid-sulfate clay in backwaters and Kuttanad; supports below-sea-level paddy and coconut."
+  },
+  {
+    "state": "Madhya Pradesh",
+    "soil": "Deep Black Soil (Malwa Vertisols)",
+    "description": "Deep basaltic clay with superior moisture storage; forms India's primary soybean, wheat, and chickpea heartland."
+  },
+  {
+    "state": "Madhya Pradesh",
+    "soil": "Mixed Red and Black Soil",
+    "description": "Prevalent across Bundelkhand and Baghelkhand; suitable for pulses, mustard, sesame, and coarse cereals."
+  },
+  {
+    "state": "Maharashtra",
+    "soil": "Black Soil (Regur)",
+    "description": "Volcanic basalt clay soil with extraordinary moisture retention; prime for cotton, soybean, sugarcane, and jowar."
+  },
+  {
+    "state": "Maharashtra",
+    "soil": "Laterite Soil",
+    "description": "Leached, acidic reddish-brown soil in the Konkan and Western Ghats; ideal for Alphonso mango, cashew, and coconut."
+  },
+  {
+    "state": "Maharashtra",
+    "soil": "Red Loam Soil",
+    "description": "Well-drained, sandy-clay loam in eastern Vidarbha; supports paddy, pigeon pea, and Nagpur mandarin oranges."
+  },
+  {
+    "state": "Manipur",
+    "soil": "Valley Alluvial Soil",
+    "description": "Organic-rich fertile clay loam in the central Imphal basin; highly productive for wetland rice, mustard, and pulses."
+  },
+  {
+    "state": "Manipur",
+    "soil": "Hill Red Soil",
+    "description": "Acidic forest loam on surrounding hills; suitable for terrace farming of maize, pineapple, ginger, and turmeric."
+  },
+  {
+    "state": "Meghalaya",
+    "soil": "Red and Laterite Soil",
+    "description": "Heavily leached, acidic loam across the Shillong plateau; optimal for seed potato, ginger, turmeric, and citrus fruits."
+  },
+  {
+    "state": "Meghalaya",
+    "soil": "Mountain Forest Peat Soil",
+    "description": "Humus-dense, moisture-holding forest soil in high rainfall zones; supports black pepper, arecanut, and betel leaf."
+  },
+  {
+    "state": "Mizoram",
+    "soil": "Red and Yellow Forest Soil",
+    "description": "Porous, acidic loamy soil on steep hilly ridges; suitable for terrace paddy, maize, passion fruit, and ginger."
+  },
+  {
+    "state": "Mizoram",
+    "soil": "Valley Alluvium",
+    "description": "Fertile narrow river silt deposits along valley floors; supports wet paddy, banana, and seasonal vegetables."
+  },
+  {
+    "state": "Nagaland",
+    "soil": "Mountain Acid Soil",
+    "description": "Humus-dense, porous forest soil on mountainous terrain; ideal for traditional terrace paddy, maize, and Naga king chilli."
+  },
+  {
+    "state": "Nagaland",
+    "soil": "Red Loamy Valley Soil",
+    "description": "Deep fertile alluvium in foothill valleys around Dimapur; suitable for oil palm, sugarcane, pulses, and soybean."
+  },
+  {
+    "state": "Odisha",
+    "soil": "Red and Yellow Soil",
+    "description": "Well-drained, iron-rich soil dominating western and interior plateaus; suitable for pulses, millets, and groundnut."
+  },
+  {
+    "state": "Odisha",
+    "soil": "Coastal Deltaic Alluvial Soil",
+    "description": "Highly productive silty loam in Mahanadi and Brahmani river deltas; major belt for rice, jute, and sugarcane."
+  },
+  {
+    "state": "Odisha",
+    "soil": "Laterite Soil",
+    "description": "Porous acidic soil found across the Eastern Ghats; suitable for cashew, mango, and social forestry."
+  },
+  {
+    "state": "Punjab",
+    "soil": "Floodplain Alluvial Soil",
+    "description": "Deep, fertile silty clay loam across the Indus tributaries plains; world-famous for high-yield wheat and paddy rotations."
+  },
+  {
+    "state": "Punjab",
+    "soil": "Arid Sandy Loam Soil",
+    "description": "Slightly alkaline, lighter-textured soil in southwestern districts; suitable for cotton, mustard, and kinnow orchards."
+  },
+  {
+    "state": "Rajasthan",
+    "soil": "Arid Desert Soil",
+    "description": "Sandy, low moisture, highly permeable soil in western Thar; ideal for drought-tolerant bajra, guar, and moth beans."
+  },
+  {
+    "state": "Rajasthan",
+    "soil": "Medium Black Soil",
+    "description": "Fertile clay loam in southeastern Hadoti belt; prime for soybean, coriander, wheat, and mustard."
+  },
+  {
+    "state": "Rajasthan",
+    "soil": "Alluvial Loam Soil",
+    "description": "Productive river basin silt in eastern districts; highly suitable for mustard, wheat, and barley."
+  },
+  {
+    "state": "Sikkim",
+    "soil": "Brown Forest Humus Soil",
+    "description": "Organic-dense, acidic mountain soil on temperate slopes; prime for certified organic large cardamom, ginger, and buckwheat."
+  },
+  {
+    "state": "Sikkim",
+    "soil": "Mountain Alpine Soil",
+    "description": "Thin, rocky soil under alpine conditions at higher altitudes; supports medicinal alpine herbs and summer pastures."
+  },
+  {
+    "state": "Tamil Nadu",
+    "soil": "Red Loamy Soil",
+    "description": "Dominant across dry inland plains; well-drained and suitable for groundnut, pulses, millets, and cotton."
+  },
+  {
+    "state": "Tamil Nadu",
+    "soil": "Black Cotton Soil",
+    "description": "Deep clayey vertisols in Coimbatore, Madurai, and Tirunelveli; suitable for cotton, chillies, and sunflower."
+  },
+  {
+    "state": "Tamil Nadu",
+    "soil": "Deltaic Alluvial Soil",
+    "description": "Nutrient-rich alluvial silt in the Cauvery delta; celebrated as the rice bowl of Tamil Nadu."
+  },
+  {
+    "state": "Telangana",
+    "soil": "Red Sandy Soil (Chalka)",
+    "description": "Coarse, well-drained soil widespread across the plateau; suitable for maize, castor, groundnut, and red gram."
+  },
+  {
+    "state": "Telangana",
+    "soil": "Deep Black Cotton Soil",
+    "description": "Moisture-retentive heavy clay vertisol in northern districts; optimal for cotton, soybean, and paddy."
+  },
+  {
+    "state": "Tripura",
+    "soil": "Red Loam and Lateritic Soil",
+    "description": "Acidic, porous soil covering undulating tilla hillocks; ideal for rubber plantations, tea, and Queen pineapples."
+  },
+  {
+    "state": "Tripura",
+    "soil": "Alluvial Valley Silt (Lunga)",
+    "description": "Moisture-rich fertile silt deposited in lunga valleys; intensively cultivated for paddy, pulses, and vegetables."
+  },
+  {
+    "state": "Uttar Pradesh",
+    "soil": "Indo-Gangetic Alluvial Soil",
+    "description": "Immense, deep fertile loam covering the Doab and eastern plains; ideal for wheat, paddy, sugarcane, and potato."
+  },
+  {
+    "state": "Uttar Pradesh",
+    "soil": "Terai Loamy Soil",
+    "description": "High moisture, organic-rich soil along northern Himalayan borders; prime for sugarcane, paddy, and lentils."
+  },
+  {
+    "state": "Uttar Pradesh",
+    "soil": "Bundelkhand Mixed Soil",
+    "description": "Rocky red and coarse black soil with low water holding capacity; suited for chickpea, pigeon pea, and mustard."
+  },
+  {
+    "state": "Uttarakhand",
+    "soil": "Brown Hill Forest Soil",
+    "description": "Humus-rich acidic loam in Kumaon and Garhwal mid-hills; renowned for apples, pears, peaches, and off-season vegetables."
+  },
+  {
+    "state": "Uttarakhand",
+    "soil": "Tarai Alluvial Soil",
+    "description": "Deep, fertile silt loam in southern plains of Udham Singh Nagar; prime for high-yield wheat, paddy, and sugarcane."
+  },
+  {
+    "state": "West Bengal",
+    "soil": "Gangetic Delta Alluvial Soil",
+    "description": "Deep, nutrient-rich alluvial clay loam in the lower Gangetic basin; top producer of paddy, jute, and potato."
+  },
+  {
+    "state": "West Bengal",
+    "soil": "Terai and Dooars Red Soil",
+    "description": "Acidic sandy loam at the Himalayan foothills; world-famous for Darjeeling and Dooars tea gardens."
+  },
+  {
+    "state": "West Bengal",
+    "soil": "Coastal Saline Soil",
+    "description": "Saline-alkali clay in the Sundarbans mangrove fringe; supports salt-tolerant rice varieties and brackish aquaculture."
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "soil": "Coastal Marine Alluvial Soil",
+    "description": "Sandy to clayey coastal strip with high mineral salinity; ideal for coconut palms, arecanut, and tropical fruits."
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "soil": "Forest Brown Loam Soil",
+    "description": "Humus-rich acidic soil on interior hill slopes; supports tropical spices like clove, cinnamon, nutmeg, and rubber."
+  },
+  {
+    "state": "Chandigarh",
+    "soil": "Siwalik Alluvial Loam",
+    "description": "Deep, well-drained fertile silty loam; ideal for urban horticulture, wheat, green fodder, and peri-urban vegetable farming."
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "soil": "Coastal Alluvial Soil",
+    "description": "Fertile silty loam along the Daman Ganga coastal plain; well-suited for wetland paddy, pulses, and vegetables."
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "soil": "Medium Black and Lateritic Soil",
+    "description": "Undulating reddish-black soil in Dadra & Nagar Haveli; suitable for paddy, finger millet (ragi), and mango orchards."
+  },
+  {
+    "state": "Delhi",
+    "soil": "Yamuna Alluvial Soil (Khadar)",
+    "description": "Moisture-dense, highly productive river silt in the active floodplain; intensively cultivated for leafy vegetables and flowers."
+  },
+  {
+    "state": "Delhi",
+    "soil": "Sandy Loam Soil (Bangar)",
+    "description": "Well-drained upland alluvial soil; historically used for wheat, mustard, and peri-urban agro-farming."
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "soil": "Karewa Lacustrine Soil",
+    "description": "Elevated silt-clay terraces in the Kashmir valley; world-famous for GI-tagged saffron, almonds, and walnuts."
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "soil": "Mountain Forest Brown Soil",
+    "description": "Deep, organic-rich temperate soil on valley slopes; world-famous for Kashmir apples, cherries, and stone fruits."
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "soil": "Alluvial Plain Soil",
+    "description": "Productive loam in the southern Jammu plains; ideal for premium Ranbir Basmati rice, wheat, and oilseeds."
+  },
+  {
+    "state": "Ladakh",
+    "soil": "Cold Desert Sandy Soil",
+    "description": "Coarse, highly permeable alkaline soil with low humus; supports sea buckthorn, naked barley (grim), and apricots with glacial meltwater."
+  },
+  {
+    "state": "Ladakh",
+    "soil": "Glacial Valley Alluvium",
+    "description": "Fine silt deposits along the Indus, Nubra, and Suru riverbanks; suitable for green peas, wheat, and greenhouse horticulture."
+  },
+  {
+    "state": "Lakshadweep",
+    "soil": "Coral Sandy Soil",
+    "description": "Porous, highly calcareous coral sand with excessive calcium carbonate; uniquely suited for coconut palms and breadfruit."
+  },
+  {
+    "state": "Puducherry",
+    "soil": "Coastal Deltaic Alluvial Soil",
+    "description": "Fertile silt loam in Karaikal and coastal Puducherry; ideal for intensive paddy, sugarcane, and pulses."
+  },
+  {
+    "state": "Puducherry",
+    "soil": "Red Lateritic Soil",
+    "description": "Porous, iron-rich upland gravelly loam; suitable for groundnut, casuarina, and cashew groves."
+  }
+]

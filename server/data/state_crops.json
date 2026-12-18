@@ -1,0 +1,862 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Sugarcane",
+    "production": 12000000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Rice",
+    "production": 8400000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Maize",
+    "production": 2100000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Chillies",
+    "production": 920000
+  },
+  {
+    "state": "Andhra Pradesh",
+    "crop": "Groundnut",
+    "production": 850000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Rice",
+    "production": 240000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Maize",
+    "production": 85000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Ginger",
+    "production": 45000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Kiwi",
+    "production": 12000
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "crop": "Large Cardamom",
+    "production": 4500
+  },
+  {
+    "state": "Assam",
+    "crop": "Rice",
+    "production": 5300000
+  },
+  {
+    "state": "Assam",
+    "crop": "Sugarcane",
+    "production": 1100000
+  },
+  {
+    "state": "Assam",
+    "crop": "Jute",
+    "production": 720000
+  },
+  {
+    "state": "Assam",
+    "crop": "Tea",
+    "production": 680000
+  },
+  {
+    "state": "Assam",
+    "crop": "Mustard",
+    "production": 180000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Sugarcane",
+    "production": 13500000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Potato",
+    "production": 8200000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Rice",
+    "production": 7600000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Wheat",
+    "production": 6300000
+  },
+  {
+    "state": "Bihar",
+    "crop": "Maize",
+    "production": 3900000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Rice",
+    "production": 8200000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Pulses",
+    "production": 620000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Maize",
+    "production": 480000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Sugarcane",
+    "production": 450000
+  },
+  {
+    "state": "Chhattisgarh",
+    "crop": "Oilseeds",
+    "production": 210000
+  },
+  {
+    "state": "Goa",
+    "crop": "Paddy",
+    "production": 140000
+  },
+  {
+    "state": "Goa",
+    "crop": "Coconut",
+    "production": 130000
+  },
+  {
+    "state": "Goa",
+    "crop": "Mango",
+    "production": 28000
+  },
+  {
+    "state": "Goa",
+    "crop": "Cashew Nut",
+    "production": 25000
+  },
+  {
+    "state": "Goa",
+    "crop": "Arecanut",
+    "production": 14000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Sugarcane",
+    "production": 14000000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Cotton",
+    "production": 9500000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Groundnut",
+    "production": 4200000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Wheat",
+    "production": 3800000
+  },
+  {
+    "state": "Gujarat",
+    "crop": "Castor Seed",
+    "production": 1450000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Wheat",
+    "production": 11800000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Sugarcane",
+    "production": 8200000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Rice",
+    "production": 4800000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Cotton",
+    "production": 1600000
+  },
+  {
+    "state": "Haryana",
+    "crop": "Mustard",
+    "production": 1400000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Off-season Vegetables",
+    "production": 1600000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Maize",
+    "production": 690000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Apple",
+    "production": 680000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Wheat",
+    "production": 580000
+  },
+  {
+    "state": "Himachal Pradesh",
+    "crop": "Potato",
+    "production": 210000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Rice",
+    "production": 3800000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Pulses",
+    "production": 650000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Maize",
+    "production": 550000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Wheat",
+    "production": 420000
+  },
+  {
+    "state": "Jharkhand",
+    "crop": "Mustard",
+    "production": 190000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Sugarcane",
+    "production": 42000000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Maize",
+    "production": 4500000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Rice",
+    "production": 4100000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Cotton",
+    "production": 2100000
+  },
+  {
+    "state": "Karnataka",
+    "crop": "Ragi",
+    "production": 1250000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Coconut",
+    "production": 5800000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Tapioca",
+    "production": 2400000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Natural Rubber",
+    "production": 650000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Rice",
+    "production": 580000
+  },
+  {
+    "state": "Kerala",
+    "crop": "Banana",
+    "production": 520000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Wheat",
+    "production": 18500000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Soybean",
+    "production": 5800000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Gram",
+    "production": 4600000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Maize",
+    "production": 4200000
+  },
+  {
+    "state": "Madhya Pradesh",
+    "crop": "Mustard",
+    "production": 1600000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Sugarcane",
+    "production": 95000000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Onion",
+    "production": 9000000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Cotton",
+    "production": 7500000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Soybean",
+    "production": 5200000
+  },
+  {
+    "state": "Maharashtra",
+    "crop": "Maize",
+    "production": 3800000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Rice",
+    "production": 410000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Pineapple",
+    "production": 110000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Potato",
+    "production": 42000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Maize",
+    "production": 32000
+  },
+  {
+    "state": "Manipur",
+    "crop": "Ginger",
+    "production": 28000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Rice",
+    "production": 290000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Potato",
+    "production": 185000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Pineapple",
+    "production": 125000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Ginger",
+    "production": 65000
+  },
+  {
+    "state": "Meghalaya",
+    "crop": "Maize",
+    "production": 48000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Banana",
+    "production": 140000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Rice",
+    "production": 62000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Ginger",
+    "production": 58000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Turmeric",
+    "production": 22000
+  },
+  {
+    "state": "Mizoram",
+    "crop": "Maize",
+    "production": 18000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Rice",
+    "production": 480000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Maize",
+    "production": 92000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Soybean",
+    "production": 24000
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Large Cardamom",
+    "production": 3200
+  },
+  {
+    "state": "Nagaland",
+    "crop": "Naga Chilli",
+    "production": 1800
+  },
+  {
+    "state": "Odisha",
+    "crop": "Rice",
+    "production": 8900000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Sugarcane",
+    "production": 3800000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Pulses",
+    "production": 450000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Groundnut",
+    "production": 320000
+  },
+  {
+    "state": "Odisha",
+    "crop": "Ragi",
+    "production": 240000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Wheat",
+    "production": 17200000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Rice",
+    "production": 13100000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Sugarcane",
+    "production": 7500000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Cotton",
+    "production": 1200000
+  },
+  {
+    "state": "Punjab",
+    "crop": "Maize",
+    "production": 450000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Wheat",
+    "production": 11500000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Mustard",
+    "production": 4800000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Bajra",
+    "production": 4600000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Guar Seed",
+    "production": 1500000
+  },
+  {
+    "state": "Rajasthan",
+    "crop": "Soybean",
+    "production": 1200000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Organic Maize",
+    "production": 65000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Ginger",
+    "production": 48000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Organic Rice",
+    "production": 19000
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Large Cardamom",
+    "production": 4800
+  },
+  {
+    "state": "Sikkim",
+    "crop": "Buckwheat",
+    "production": 4200
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Sugarcane",
+    "production": 16500000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Rice",
+    "production": 7200000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Banana",
+    "production": 4100000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Maize",
+    "production": 2600000
+  },
+  {
+    "state": "Tamil Nadu",
+    "crop": "Groundnut",
+    "production": 1050000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Rice",
+    "production": 8700000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Cotton",
+    "production": 5800000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Maize",
+    "production": 2400000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Soybean",
+    "production": 380000
+  },
+  {
+    "state": "Telangana",
+    "crop": "Red Gram",
+    "production": 320000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Rice",
+    "production": 810000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Jackfruit",
+    "production": 240000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Pineapple",
+    "production": 160000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Natural Rubber",
+    "production": 75000
+  },
+  {
+    "state": "Tripura",
+    "crop": "Jute",
+    "production": 14000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Sugarcane",
+    "production": 145000000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Wheat",
+    "production": 34000000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Rice",
+    "production": 15500000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Potato",
+    "production": 15000000
+  },
+  {
+    "state": "Uttar Pradesh",
+    "crop": "Mustard",
+    "production": 1800000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Sugarcane",
+    "production": 6800000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Wheat",
+    "production": 920000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Rice",
+    "production": 640000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Finger Millet",
+    "production": 160000
+  },
+  {
+    "state": "Uttarakhand",
+    "crop": "Soybean",
+    "production": 140000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Rice",
+    "production": 16800000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Potato",
+    "production": 12500000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Jute",
+    "production": 7200000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Maize",
+    "production": 1900000
+  },
+  {
+    "state": "West Bengal",
+    "crop": "Tea",
+    "production": 410000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Coconut",
+    "production": 92000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Banana",
+    "production": 18000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Paddy",
+    "production": 16000
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "crop": "Arecanut",
+    "production": 12000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Fodder Crops",
+    "production": 18000
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Vegetables",
+    "production": 6500
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Wheat",
+    "production": 4200
+  },
+  {
+    "state": "Chandigarh",
+    "crop": "Maize",
+    "production": 1800
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Paddy",
+    "production": 32000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Mango",
+    "production": 12000
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Ragi",
+    "production": 4200
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "crop": "Pulses",
+    "production": 3800
+  },
+  {
+    "state": "Delhi",
+    "crop": "Vegetables",
+    "production": 120000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Wheat",
+    "production": 85000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Paddy",
+    "production": 22000
+  },
+  {
+    "state": "Delhi",
+    "crop": "Mustard",
+    "production": 8500
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Apple",
+    "production": 1850000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Rice",
+    "production": 580000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Maize",
+    "production": 510000
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "crop": "Walnut",
+    "production": 260000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Apricot",
+    "production": 16000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Barley",
+    "production": 14000
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Wheat",
+    "production": 8500
+  },
+  {
+    "state": "Ladakh",
+    "crop": "Green Peas",
+    "production": 5800
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Coconut",
+    "production": 58000
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Banana",
+    "production": 1200
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Breadfruit",
+    "production": 850
+  },
+  {
+    "state": "Lakshadweep",
+    "crop": "Tapioca",
+    "production": 650
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Sugarcane",
+    "production": 180000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Paddy",
+    "production": 55000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Banana",
+    "production": 24000
+  },
+  {
+    "state": "Puducherry",
+    "crop": "Tapioca",
+    "production": 16000
+  }
+]

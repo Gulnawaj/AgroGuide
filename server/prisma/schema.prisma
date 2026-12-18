@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model SoilType {
+  id          Int     @id @default(autoincrement())
+  state       String
+  soil        String
+  description String?
+
+  @@index([state])
+  @@map("soil_types")
+}
+
+model LandUse {
+  id             Int    @id @default(autoincrement())
+  state          String @unique
+  fertileArea    Float  @map("fertile_area")
+  nonFertileArea Float  @map("non_fertile_area")
+
+  @@map("land_use")
+}
+
+model StateCrop {
+  id         Int    @id @default(autoincrement())
+  state      String
+  crop       String
+  production Float
+
+  @@index([state])
+  @@map("state_crops")
+}
+
+model CropProfitability {
+  id               Int    @id @default(autoincrement())
+  state            String
+  crop             String
+  year             Int
+  profitPerHectare Float  @map("profit_per_hectare")
+
+  @@index([state, crop, year])
+  @@map("crop_profitability")
+}
+
+model CropStat {
+  id         Int     @id @default(autoincrement())
+  crop       String
+  state      String
+  year       String
+  season     String
+  metric     String
+  value      Float?
+  unit       String?
+  majorCrops String? @map("major_crops")
+  source     String?
+  metadata   Json?
+
+  @@index([state, crop, year, metric])
+  @@map("crop_stats")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  fullName  String   @map("full_name")
+  email     String   @unique
+  role      String   @default("farmer")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}
+
+model CropScan {
+  id           Int      @id @default(autoincrement())
+  userId       String?  @map("user_id")
+  imageUrl     String   @map("image_url")
+  cropName     String   @map("crop_name")
+  status       String
+  diseaseName  String?  @map("disease_name")
+  organicCure  String?  @map("organic_cure")
+  chemicalCure String?  @map("chemical_cure")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@index([userId, createdAt])
+  @@map("crop_scans")
+}

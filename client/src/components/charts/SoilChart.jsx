@@ -25,6 +25,14 @@ const DEFAULT_SOIL = [
 ];
 
 export default function SoilChart({ data }) {
+  if (Array.isArray(data) && data.length === 0) {
+    return (
+      <div className="w-full h-72 flex items-center justify-center bg-gray-50 rounded-xl border border-dashed border-gray-200 text-xs text-gray-500">
+        No soil composition data recorded for this state.
+      </div>
+    );
+  }
+
   let chartData = DEFAULT_SOIL;
 
   if (Array.isArray(data) && data.length > 0) {

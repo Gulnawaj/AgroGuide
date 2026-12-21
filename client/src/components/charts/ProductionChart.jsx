@@ -41,6 +41,14 @@ function formatYAxisTick(val) {
 }
 
 export default function ProductionChart({ data }) {
+  if (Array.isArray(data) && data.length === 0) {
+    return (
+      <div className="w-full h-72 flex items-center justify-center bg-gray-50 rounded-xl border border-dashed border-gray-200 text-xs text-gray-500">
+        No crop production data recorded for this state.
+      </div>
+    );
+  }
+
   let chartData = DEFAULT_PRODUCTION;
 
   if (Array.isArray(data) && data.length > 0) {

@@ -72,5 +72,9 @@ export const scanCrop = (formData) =>
 export const getWeather = (district) =>
   api.get(`/widgets/weather?district=${encodeURIComponent(district)}`);
 export const getMandiPrices = () => api.get('/widgets/mandi');
+export const getNearbyFarmland = (lat, lon) =>
+  api.get('/widgets/farmland', { params: { lat, lon }, timeout: 50000 });
+export const getNearbyCrops = (district, state) =>
+  api.get('/map/nearby-crops', { params: { district, state } });
 
 export default api;

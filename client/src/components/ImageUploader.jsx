@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import {
   UploadCloud,
   Image as ImageIcon,
@@ -62,6 +62,14 @@ export default function ImageUploader() {
   const [language, setLanguage] = useState('en'); // 'en' | 'hi'
 
   const fileInputRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (previewUrl) {
+        URL.revokeObjectURL(previewUrl);
+      }
+    };
+  }, [previewUrl]);
 
   const validateAndSetFile = (file) => {
     setErrorMessage(null);
@@ -150,6 +158,7 @@ export default function ImageUploader() {
       setScanResult({
         id: data.id,
         imageUrl: data.imageUrl,
+        engineLabel: data.engineLabel || null,
         processingTimeMs: data.processingTimeMs,
         cropName,
         status,
@@ -499,7 +508,12 @@ export default function ImageUploader() {
 
             {/* Saved Scan Metadata & Reset */}
             <div className="pt-2 border-t border-gray-100 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500">
-              <div className="flex items-center space-x-3">
+              <div className="flex flex-wrap items-center gap-3">
+                {scanResult.engineLabel && (
+                  <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-green-50 text-green-800 border border-green-200">
+                    {scanResult.engineLabel}
+                  </span>
+                )}
                 {scanResult.id && (
                   <span>
                     {labels.scanIdLabel}: #{scanResult.id}

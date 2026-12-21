@@ -33,13 +33,15 @@ export default function MandiWidget() {
       );
 
       let items = [];
-      if (Array.isArray(raw.prices)) {
+      if (Array.isArray(raw.prices) && raw.prices.length > 0) {
         items = raw.prices;
-      } else if (Array.isArray(raw.data)) {
+      } else if (Array.isArray(raw.mockPrices) && raw.mockPrices.length > 0) {
+        items = raw.mockPrices;
+      } else if (Array.isArray(raw.data) && raw.data.length > 0) {
         items = raw.data;
-      } else if (Array.isArray(raw.records)) {
+      } else if (Array.isArray(raw.records) && raw.records.length > 0) {
         items = raw.records;
-      } else if (Array.isArray(raw)) {
+      } else if (Array.isArray(raw) && raw.length > 0) {
         items = raw;
       }
 

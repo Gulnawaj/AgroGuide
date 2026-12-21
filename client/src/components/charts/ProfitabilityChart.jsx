@@ -10,39 +10,42 @@ import {
   ResponsiveContainer,
 } from 'recharts';
 
-const DEFAULT_PROFITABILITY = [
-  { year: '2020', Wheat: 22500, Rice: 26000, Cotton: 32000, Mustard: 19500 },
-  { year: '2021', Wheat: 24800, Rice: 28200, Cotton: 35500, Mustard: 22000 },
-  { year: '2022', Wheat: 27500, Rice: 31000, Cotton: 39800, Mustard: 25800 },
-  { year: '2023', Wheat: 31000, Rice: 34200, Cotton: 43500, Mustard: 28500 },
-  { year: '2024', Wheat: 35000, Rice: 38000, Cotton: 48200, Mustard: 32400 },
-];
-
-const CROP_LINES = [
-  { key: 'Wheat', color: '#16a34a' },
-  { key: 'Rice', color: '#0284c7' },
-  { key: 'Cotton', color: '#eab308' },
-  { key: 'Mustard', color: '#ea580c' },
+const CROP_COLORS = [
+  '#16a34a',
+  '#0284c7',
+  '#eab308',
+  '#ea580c',
+  '#7c3aed',
+  '#0d9488',
 ];
 
 export default function ProfitabilityChart({ data }) {
-  let chartData = DEFAULT_PROFITABILITY;
+  const chartData = Array.isArray(data) ? data : [];
 
-  if (Array.isArray(data) && data.length > 0) {
-    chartData = data;
+  if (chartData.length === 0) {
+    return (
+      <div className="w-full h-72 flex items-center justify-center bg-gray-50 rounded-xl border border-dashed border-gray-200 text-xs text-gray-500">
+        No multi-year profitability data recorded for this state.
+      </div>
+    );
   }
 
-  // Detect which keys exist besides 'year'
-  const availableKeys = chartData.length > 0
-    ? Object.keys(chartData[0]).filter((k) => k !== 'year' && k !== 'name' && k !== 'id')
-    : [];
+  // Collect all unique crop keys across all year entries
+  const keysSet = new Set();
+  for (const row of chartData) {
+    if (row && typeof row === 'object') {
+      Object.keys(row).forEach((k) => {
+        if (k !== 'year' && k !== 'name' && k !== 'id') {
+          keysSet.add(k);
+        }
+      });
+    }
+  }
 
-  const linesToRender = availableKeys.length > 0
-    ? availableKeys.map((key, idx) => ({
-        key,
-        color: CROP_LINES[idx % CROP_LINES.length]?.color || '#16a34a',
-      }))
-    : CROP_LINES;
+  const linesToRender = Array.from(keysSet).map((key, idx) => ({
+    key,
+    color: CROP_COLORS[idx % CROP_COLORS.length],
+  }));
 
   const CustomTooltip = ({ active, payload, label }) => {
     if (active && payload && payload.length) {
@@ -82,7 +85,7 @@ export default function ProfitabilityChart({ data }) {
           />
           <YAxis
             tick={{ fontSize: 11, fill: '#4b5563' }}
-            tickFormatter={(val) => `₹${val >= 1000 ? `${(val / 1000).toFixed(0)}k` : val}`}
+            tickFormatter={(val) => `₹${val >= 1000 ? `${Number((val / 1000).toFixed(1))}k` : val}`}
           />
           <Tooltip content={<CustomTooltip />} />
           <Legend
@@ -101,6 +104,7 @@ export default function ProfitabilityChart({ data }) {
               strokeWidth={2.5}
               dot={{ r: 4, strokeWidth: 1.5, fill: '#ffffff', stroke: color }}
               activeDot={{ r: 6 }}
+              connectNulls
             />
           ))}
         </LineChart>

@@ -147,7 +147,7 @@ export default function StateFertileMap({ stateName, fertility = [], soil = [] }
       </div>
 
       {/* Interactive Leaflet Map */}
-      <div className="relative w-full h-80 sm:h-96 rounded-xl overflow-hidden border border-gray-200 z-0">
+      <div className="relative w-full h-80 sm:h-96 rounded-xl overflow-hidden border border-gray-200 z-0 isolate">
         <MapContainer
           center={geo.center}
           zoom={Math.min(geo.zoom || 7, 7)}

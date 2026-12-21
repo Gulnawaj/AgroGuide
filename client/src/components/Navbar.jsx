@@ -39,7 +39,7 @@ export default function Navbar() {
   const displayName = user?.name || (user?.email ? user.email.split('@')[0] : 'Farmer');
 
   return (
-    <nav className="bg-green-800 text-white shadow-md sticky top-0 z-50">
+    <nav className="bg-green-800 text-white shadow-md sticky top-0 z-[1100]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Left Brand */}
